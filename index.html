@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+</head>
+<body>
+
+    <h2>Endereço de cobrança</h2>
+    
+    <div>
+
+
+        <div class="my-3">
+
+            <div class="row">
+                <div class="col-md-6">
+                    <label for="nome">Primeiro nome:</label>
+                    <input type="text" id="nome" class="form-control">
+                </div>
+                <div class="col-md-6">
+                    <label for="sobrenome">Sobrenome:</label>
+                    <input type="text" id="sobrenome" class="form-control">
+                </div>
+            </div>
+            
+            <div class="my-3">
+                <label for="usuario" class="form-label">Nome do usuário:</label>
+                <div class="input-group">
+                    <span class="input-group-text"><i class="bi bi-person"></i></span>
+                    <input type="text" id="usuario" class="form-control" placeholder="Nome do usuário">
+                </div>
+            </div>
+            
+            <div class="my-3">
+                <label for="email" class="form-label">E-mail:</label>
+                <div class="input-group">
+                    <span class="input-group-text"><i class="bi bi-envelope"></i></span>
+                    <input type="email" id="email" class="form-control" placeholder="voce@exemplo.com">
+                </div>
+            </div>
+            
+            <div class="my-3">
+                <label for="endereco">Endereço:</label>
+                <div class="input-group">
+                    <span class="input-group-text"><i class="bi bi-envelope"></i></span>
+                    <input type="text" id="endereco" class="form-control" placeholder="1234 Rua Principal">
+                </div>
+            </div>
+            
+            <div class="row">
+                
+                <div class="col-md-6">
+                    
+                    <label for="pais" class="form-label">País</label>
+                    <select id="pais" class="form-select">
+                        <option>Escolher...</option>
+                        <option>Estados Unidos</option>
+                        <option>Rússia</option>
+                        <option>China</option>
+                        <option>Índia</option>
+                        <option>Coreia do Sul</option>
+                        <option>Reino Unido</option>
+                        <option>Japão</option>
+                        <option>Turquia</option>
+                        <option>Paquistão</option>
+                        <option>Itália</option>
+                        <option>Brasil</option>
+                        <option>França</option>
+                        <option>Indonésia</option>
+                        <option>Irã</option>
+                        <option>Egito</option>
+                    </select>
+
+                </div>
+                <div class="col-md-6">
+                    
+                    <label for="pais" class="form-label">Estado</label>
+                    <select id="pais" class="form-select">
+                        <option>Califórnia</option>
+                        <option>Moscou</option>
+                        <option>Guangdong</option>
+                        <option>Maharashtra</option>
+                        <option>Gyeonggi</option>
+                        <option>Sudeste da Inglaterra</option>
+                        <option>Paris</option>
+                        <option>Tóquio</option>
+                        <option>Istambul</option>
+                        <option>Lombardia</option>
+                        <option>São Paulo</option>
+                        <option>Punjab</option>
+                        <option>Java Ocidental</option>
+                        <option>Renânia do Norte-Vestfália</option>
+                        <option>Distrito Central</option>
+                    </select>
+
+                </div>
+
+                
+
+            </div>
+            
+            <hr>
+
+                <div class="my-3">
+                    <div class="form-check">
+                        <input type="checkbox" id="cafe" class="form-check-input">
+                        <label for="cafe" class="form-check-label">O endereço de entrega é o mesmo que o meu endereço de cobrança.</label>
+                    </div>
+                    <div class="form-check">
+                        <input type="checkbox" id="cafe" class="form-check-input">
+                        <label for="cafe" class="form-check-label">Guarde esta informação para a próxima vez.</label>
+                    </div>
+                </div>
+
+            <hr>
+
+            <h3>Pagamento</h3>
+
+            <div class="my-3">
+
+            <div class="form-check">
+                <input type="radio" id="credito" class="form-check-input" name="pagamento">
+                <label for="credito" class="form-check-label">Cartão de crédito</label>
+            </div>
+
+            <div class="form-check">
+                <input type="radio" id="queijo" class="form-check-input" name="pagamento">
+                <label for="queijo" class="form-check-label">Cartão de débito</label>
+            </div>
+
+            <div class="form-check">
+                <input type="radio" id="cueca" class="form-check-input" name="pagamento">
+                <label for="cueca" class="form-check-label">PayPal</label>
+            </div>
+
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <label for="nome cartao">Nome no cartão</label>
+                    <input type="text" id="nome cartao" class="form-control">
+                    <div class="form-text">Nome completo conforme consta no cartão</div>
+                </div>
+                <div class="col-md-6">
+                    <label for="numero credito">Número de cartão de crédito:</label>
+                    <input type="text" id="numero credito" class="form-control">
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-3 col-md-12">
+                    <label for="validade">Validade</label>
+                    <input type="text" id="validade" class="form-control">
+                </div>
+                <div class="col-3 col-md-12">
+                    <label for="cvv">CVV</label>
+                    <input type="text" id="cvv" class="form-control">
+                </div>
+                </div>
+
+            </div>
+            
+            <hr class="my-4">
+
+            <button class="btn btn-primary btn-lg w-100 shadow-sm" type="submit">
+                <i class="bi bi-lock-fill"></i>
+                Continuar para o checkout   
+            </button>
+
+
+        </div>
+    </div>
+</body>
+</html>
